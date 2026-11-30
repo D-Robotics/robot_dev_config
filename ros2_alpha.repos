@@ -66,7 +66,7 @@ repositories:
   box/hobot_perception/parking_perception:
     type: git
     url: https://github.com/D-Robotics/parking_perception.git
-    version: tros_2.1.0
+    version: tros_2.1.1
   box/hobot_perception/mono2d_trash_detection:
     type: git
     url: https://github.com/D-Robotics/mono2d_trash_detection.git
